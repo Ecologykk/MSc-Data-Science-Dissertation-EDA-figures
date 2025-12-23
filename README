@@ -1,0 +1,22 @@
+# Exploratory Data Analysis (EDA) Figures
+
+This repository contains the complete set of exploratory data analysis (EDA) figures referenced in the thesis proposal:
+
+**“Predictive Modeling of Portuguese Judicial Decisions using ML, DL and LLMs.”**
+
+Due to space constraints in the proposal document, only representative figures are included in the main text. The figures provided here ensure transparency, reproducibility, and allow interested readers to inspect the full EDA conducted on the datasets.
+
+## Contents
+
+- Temporal distributions of decisions  
+- Class balance and label distributions  
+- Dataset composition statistics  
+- Additional exploratory plots referenced in the text  
+
+File names are descriptive and correspond directly to the figures discussed in the proposal.
+
+## Notes
+
+- All figures are derived from the same preprocessed datasets described in the proposal.
+- No additional analysis beyond what is discussed in the text is introduced here.
+- This repository is intended as **supplementary material**.
